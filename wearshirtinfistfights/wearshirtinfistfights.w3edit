@@ -1,7 +1,7 @@
 {
     "name": "wearshirtinfistfights",
     "modName": "Wear Shirt In Fist Fights",
-    "version": "0.1dev",
+    "version": "1.0rc1",
     "gameVersion": "",
     "description": "A mod for The Witcher 3. Makes Geralt equip a shirt from the player's inventory, if available, when starting a fist fight.",
     "thumbnail": "",
