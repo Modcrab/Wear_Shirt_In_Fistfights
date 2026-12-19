@@ -3406,6 +3406,8 @@ quest function UnequipPlayerItemsQuest(steelSword, silverSword, chestArmor, boot
 	var currentSlot	: EEquipmentSlots;
 	
 	player = GetWitcherPlayer();
+
+	if (player) player.Modcrab_OnUnequipPlayerItemsQuestStart(equipItems);
 	
 	if (!equipItems)
 	{
@@ -3519,6 +3521,8 @@ quest function UnequipPlayerItemsQuest(steelSword, silverSword, chestArmor, boot
 			}
 		}
 	}
+
+	if (player) player.Modcrab_OnUnequipPlayerItemsQuestEnd(equipItems);
 }
 
 
