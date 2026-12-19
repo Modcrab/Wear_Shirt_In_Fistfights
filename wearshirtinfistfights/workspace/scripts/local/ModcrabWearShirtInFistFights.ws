@@ -92,14 +92,14 @@ function Modcrab_EquipShirtIfNeeded()
 	
 	if (m_Modcrab_IsInFistFight && m_Modcrab_IsInUnequipState)
 	{	
-		if (m_Modcrab_HasArmorToRestore)
-		{
-			theGame.GetGuiManager().ShowNotification( "Modcrab: Shirt On, Will Restore" );
-		}
-		else
-		{
-			theGame.GetGuiManager().ShowNotification( "Modcrab: Shirt On, Nothing To Restore" );
-		}
+		// if (m_Modcrab_HasArmorToRestore)
+		// {
+		// 	theGame.GetGuiManager().ShowNotification( "Modcrab: Shirt On, Will Restore" );
+		// }
+		// else
+		// {
+		// 	theGame.GetGuiManager().ShowNotification( "Modcrab: Shirt On, Nothing To Restore" );
+		// }
 		player = GetWitcherPlayer();
 		inv = player.GetInventory();
 		shirtItemName = 'Geralt Shirt';
