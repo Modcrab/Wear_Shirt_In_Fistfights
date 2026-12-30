@@ -1,0 +1,3 @@
+[modWearShirtInFistfights]
+modWearShirtInFistfightsWearShirt=true
+modWearShirtInFistfightsHideGloves=false

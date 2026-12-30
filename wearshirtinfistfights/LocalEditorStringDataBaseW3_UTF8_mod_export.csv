@@ -1,0 +1,6 @@
+ID;RESOURCE;PROPERTY;VOICEOVER;KEY;BR;CZ;UA;RU;AR;TR;CN;PL;IT;FR;DE;ZH;ESMX;EN;KR;ES;JP;HU
+64538790;CUSTOM;All;;option_mod_wear_shirt_in_fistfights_hide_gloves;;;;;;;;;;;;;;Hide gloves during fistfights;;;;
+64538791;CUSTOM;All;;;;;;;;;;;;;;;;;;;;
+64538787;CUSTOM;All;;panel_Mods;;;;;;;;;;;;;;Mods;;;;
+64538788;CUSTOM;All;;panel_mod_wear_shirt_in_fistfights_display_name;;;;;;;;;;;;;;Wear Shirt In Fistfights;;;;
+64538789;CUSTOM;All;;option_mod_wear_shirt_in_fistfights_wear_shirt;;;;;;;;;;;;;;Wear shirt from inventory during fistfights;;;;

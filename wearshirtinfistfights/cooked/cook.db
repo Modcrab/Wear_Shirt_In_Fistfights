@@ -7,10 +7,10 @@
             "id": "4D032301-88A4CB1D-F0B3964D-E2338BE4"
         },
         {
-            "path": "scripts\\local\\modcrabwearshirtinfistfights.ws",
+            "path": "scripts\\local\\wearshirtinfistfightsannotation.ws",
             "level": 0,
             "seed": 1,
-            "id": "73DCFE71-C3F5A275-5D9E3D79-01FC60CA"
+            "id": "FF08BBDA-503267C7-1A01ACB3-E08F2108"
         }
     ]
 }

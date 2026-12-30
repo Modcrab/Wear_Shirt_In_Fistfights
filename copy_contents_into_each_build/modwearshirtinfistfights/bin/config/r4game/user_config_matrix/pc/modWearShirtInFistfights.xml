@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<UserConfig>
+		<Group id="modWearShirtInFistfights" displayName="Mods.mod_wear_shirt_in_fistfights_display_name">
+			<VisibleVars>
+				<Var id="modWearShirtInFistfightsWearShirt" displayName="mod_wear_shirt_in_fistfights_wear_shirt" displayType="TOGGLE"/>
+				<Var id="modWearShirtInFistfightsHideGloves" displayName="mod_wear_shirt_in_fistfights_hide_gloves" displayType="TOGGLE"/>
+			</VisibleVars>
+		</Group>
+</UserConfig>
